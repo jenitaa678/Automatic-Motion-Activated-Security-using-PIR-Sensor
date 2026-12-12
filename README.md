@@ -60,8 +60,7 @@ Step 7: Save Your Work
 
 
 # Code:
-
-```cpp
+```
 #define PIR_PIN 2
 #define LED_PIN 13
 
@@ -97,10 +96,11 @@ void loop()
     delay(200);
 }
 ```
-### Tinkercad Code
-<img width="355" height="243" alt="image" src="https://github.com/user-attachments/assets/ea9a4308-4bed-400e-92aa-acff783ae017" />
 
-## WORKING PRINCIPLE
+# TINKERCAD CODE
+<img width="355" height="243" alt="image" src="https://github.com/user-attachments/assets/2159618c-a90d-47c5-9515-2e4a3ad96eb2" />
+
+# WORKING PRINCIPLE
 1. The PIR sensor detects changes in infrared radiation emitted by warm objects such as the human body.
 2. The Fresnel lens focuses the infrared radiation onto the pyroelectric sensing elements inside the sensor.
 3. When a person moves within the detection range, the infrared radiation pattern changes.
@@ -110,12 +110,19 @@ void loop()
 7. When the input becomes LOW, the Arduino switches OFF the LED.
 8. This process repeats continuously to provide automatic motion detection.
 
+
+
+
 # Output:
+<img width="985" height="557" alt="image" src="https://github.com/user-attachments/assets/f2772e83-f300-41d1-82a7-2dc76fa9aa30" />
 
-<img width="985" height="557" alt="image" src="https://github.com/user-attachments/assets/82d8dd13-5d83-4b5c-81ed-7eee54a81ff3" />
+# SOFTWARE OUTPUT:
 
-### Software Output
-<img width="738" height="776" alt="image" src="https://github.com/user-attachments/assets/1c1bcbfb-8f6e-4ba5-9afd-2e511565543a" />
+<img width="738" height="776" alt="image" src="https://github.com/user-attachments/assets/163d8c2d-0ef5-4d30-8e58-e7b0d641f5d2" />
+
+
+
+
 
 
 # Result:
